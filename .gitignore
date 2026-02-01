@@ -1,0 +1,20 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.env/
+
+# Ollama local files
+.ollama/
+memory/
+
+# VS Code
+.vscode/
+
+# OS junk
+.DS_Store
+Thumbs.db
